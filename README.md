@@ -9,3 +9,4 @@ logrando estabilizar el brazo articulado en una posición angular deseada a trav
 ## Integrantes del Equipo
 Claudio Eduardo Galvan Balderas 
 Luis Santiago Montoya Garduño
+Luis Fernando Sánchez Moran
